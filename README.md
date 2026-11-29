@@ -1,12 +1,20 @@
 # SkyWebFramework.DependencyInjection
 
 [![NuGet Version](https://img.shields.io/nuget/v/SkyWebFramework.DependencyInjection.svg)](https://www.nuget.org/packages/SkyWebFramework.DependencyInjection)
-[![GitHub](https://img.shields.io/badge/GitHub-SkyDevLab%2FSkyWebFramework.DependencyInjection-181717?logo=github)](https://github.com/SkyDevLab/SkyWebFramework.DependencyInjection)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
+[![GitHub](https://img.shields.io/badge/GitHub-SkyDevLab%2FSkyWebFramework.DependencyInjection-181717?logo=github)](https://github.com/SkyDevLab/SkyWebFramework.DependencyInjection)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE.txt)
 [![.NET](https://img.shields.io/badge/.NET-8.0%20%7C%209.0-purple.svg)](https://dotnet.microsoft.com/)
 
 **SkyWebFramework.DependencyInjection** (EasyDI) is an enterprise-grade, high-performance convention and attribute-driven Dependency Injection framework for .NET 8 and .NET 9.
 
 It eliminates repetitive `builder.Services.AddScoped<...>()` boilerplate code by automatically scanning assemblies, resolving conventions, supporting modular composition, applying decorators/interceptors, and detecting captive/circular dependencies at startup.
+
+---
+
+## 🔗 Repository & Links
+
+- **GitHub Repository**: [Skyrunner-Dev-ops/SkyWebFramework.DependencyInjection](https://github.com/Skyrunner-Dev-ops/SkyWebFramework.DependencyInjection)
+- **NuGet Package**: [SkyWebFramework.DependencyInjection on NuGet.org](https://www.nuget.org/packages/SkyWebFramework.DependencyInjection)
 
 ---
 
@@ -35,6 +43,18 @@ Or via Package Manager Console:
 
 ```powershell
 Install-Package SkyWebFramework.DependencyInjection
+```
+
+---
+
+## 🛠️ Clone & Build Locally
+
+To clone and build the source code locally:
+
+```bash
+git clone https://github.com/Skyrunner-Dev-ops/SkyWebFramework.DependencyInjection.git
+cd SkyWebFramework.DependencyInjection
+dotnet build -c Release
 ```
 
 ---
@@ -180,6 +200,18 @@ services.PrintEasyServiceSummary();
 // Export full container state as formatted JSON
 string jsonReport = services.ExportRegistrationsAsJson();
 ```
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome! Please feel free to submit issues or pull requests on [GitHub](https://github.com/Skyrunner-Dev-ops/SkyWebFramework.DependencyInjection).
+
+1. Fork the Repository: `https://github.com/Skyrunner-Dev-ops/SkyWebFramework.DependencyInjection`
+2. Create your Feature Branch: `git checkout -b feature/AmazingFeature`
+3. Commit your Changes: `git commit -m 'Add some AmazingFeature'`
+4. Push to the Branch: `git push origin feature/AmazingFeature`
+5. Open a Pull Request
 
 ---
 
